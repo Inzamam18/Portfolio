@@ -1,0 +1,59 @@
+
+
+#about {
+    background-color: aliceblue;
+    padding: 10px;
+}
+
+#aboutme {
+    display: none;
+    margin-top: 10px;
+    background-color: #eee;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+#about:hover #aboutme {
+    display: block;
+}
+
+#skills {
+    background-color: #b73131;
+    border-left: solid blue 4px;
+    border-radius: 10px;
+    padding: 10px;
+    margin-top: 20px;
+}
+
+#education {
+    background-color: #15886b;
+    padding: 10px;
+    margin-top: 20px;
+    border-left:solid #d81818 4px;
+    border-radius: 10px;
+}
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Georgia', serif;
+}
+
+
+.header {
+  background-color: #1183b1; /* dark blue */
+  color: white;
+  text-align: center;
+  padding: 10px 10px;
+}
+
+.header h1 {
+  font-size: 48px;
+  margin: 0;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.header p {
+  font-size: 20px;
+  margin-top: 10px;
+}
